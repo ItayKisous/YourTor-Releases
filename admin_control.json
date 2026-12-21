@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "updatedUnix": 0,
+  "maintenanceMode": false,
+  "maintenanceMessageEn": "",
+  "maintenanceMessageHe": "",
+  "minRequiredVersion": "",
+  "announcementEn": "",
+  "announcementHe": "",
+  "announcementLevel": "info",
+  "xpMultiplier": 1.0,
+  "coinMultiplier": 1.0,
+  "disabledGames": [],
+  "extraDevPuids": [],
+  "modPuids": [],
+  "testerPuids": [],
+  "bans": [],
+  "grants": []
+}
