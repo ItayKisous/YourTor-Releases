@@ -1,33 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedUnix": 1797900347,
+  "updatedUnix": 1797954367,
   "maintenanceMode": false,
   "maintenanceMessageEn": "",
   "maintenanceMessageHe": "",
   "minRequiredVersion": "",
-  "announcementEn": "Shadow Duel is temporarily disabled",
-  "announcementHe": "\u05D3\u05D5-\u05E7\u05E8\u05D1 \u05D4\u05E6\u05DC\u05DC\u05D9\u05DD \u05DB\u05D1\u05D5\u05D9 \u05D6\u05DE\u05E0\u05D9\u05EA",
+  "announcementEn": "",
+  "announcementHe": "",
   "announcementLevel": "info",
   "xpMultiplier": 1,
   "coinMultiplier": 1,
-  "disabledGames": [
-    "shadow_duel"
-  ],
+  "disabledGames": [],
   "extraDevPuids": [],
   "modPuids": [],
   "testerPuids": [],
   "bans": [],
-  "grants": [
-    {
-      "grantId": "g_1797900294",
-      "targetPuid": "00023f6ffdca4b67a6fc02cad66bf7b2",
-      "xp": 0,
-      "coins": 0,
-      "cosmeticIds": "",
-      "grantPremium": true,
-      "reasonEn": "Roro3434001 is a bum.",
-      "reasonHe": "Roro3434001 is a bum.",
-      "expiresUnix": 0
-    }
-  ]
+  "grants": []
 }
