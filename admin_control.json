@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedUnix": 1797875864,
+  "updatedUnix": 1797900347,
   "maintenanceMode": false,
   "maintenanceMessageEn": "",
   "maintenanceMessageHe": "",
@@ -17,5 +17,17 @@
   "modPuids": [],
   "testerPuids": [],
   "bans": [],
-  "grants": []
+  "grants": [
+    {
+      "grantId": "g_1797900294",
+      "targetPuid": "00023f6ffdca4b67a6fc02cad66bf7b2",
+      "xp": 0,
+      "coins": 0,
+      "cosmeticIds": "",
+      "grantPremium": true,
+      "reasonEn": "Roro3434001 is a bum.",
+      "reasonHe": "Roro3434001 is a bum.",
+      "expiresUnix": 0
+    }
+  ]
 }
